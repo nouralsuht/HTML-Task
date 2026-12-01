@@ -1,40 +1,11 @@
-\# HTML Task
+# HTML Fundamentals Exercises
 
+Three standalone pages for practicing HTML forms, lists, and tables.
 
+| Page | What it demonstrates |
+| --- | --- |
+| [Application form](form.html) | Labels and input controls for collecting application details |
+| [Lists](list.html) | Ordered and unordered lists, including a descending ranking |
+| [Tables](table.html) | Tabular markup with merged rows and columns using `rowspan` and `colspan` |
 
-\## What is this task?
-
-
-
-This task is an HTML-only assignment.
-
-It includes different HTML pages to practice forms, lists, and tables.
-
-
-
-\## Pages
-
-
-
-\- form.html - Application Form
-
-\- list.html - Ordered and Unordered Lists
-
-\- table.html - HTML Tables using colspan and rowspan
-
-
-
-\## Technologies Used
-
-
-
-\- HTML
-
-
-
-\## GitHub Repository
-
-
-
-https://github.com/nouralsuht/HTML-Task.git
-
+Open any page directly in a browser. The form is an HTML markup exercise.
